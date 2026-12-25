@@ -16,20 +16,16 @@ services:
       # Render genera un valor aleatorio: la clave de sesión no se escribe a mano.
       - key: SECRET_KEY
         generateValue: true
-      # Secretos que Render pide al crear el blueprint y guarda cifrados.
+      # Render pide estos dos valores al crear el blueprint (sync: false).
+      # DATABASE_URL: cadena de conexión de PostgreSQL (por ejemplo, Neon).
       - key: DATABASE_URL
         sync: false
       - key: ADMIN_USERNAME
         value: admin
       - key: ADMIN_PASSWORD
         sync: false
-      # URL pública del frontend (para los enlaces de vuelta de Stripe y CORS).
-      - key: FRONTEND_URL
-        sync: false
-      - key: CORS_ORIGINS
-        sync: false
-      # Pagos: claves de Stripe (https://dashboard.stripe.com/apikeys).
-      - key: STRIPE_SECRET_KEY
-        sync: false
-      - key: STRIPE_WEBHOOK_SECRET
-        sync: false
+      # El resto se añade a mano en Render -> Environment cuando se conozcan:
+      # - FRONTEND_URL: URL pública del frontend (Vercel); se usa en los enlaces
+      #   de vuelta de Stripe.
+      # - CORS_ORIGINS: la misma URL del frontend.
+      # - STRIPE_SECRET_KEY y STRIPE_WEBHOOK_SECRET: al configurar los pagos.
