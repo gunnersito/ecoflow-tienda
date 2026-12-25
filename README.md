@@ -90,27 +90,50 @@ fecha futura y cualquier CVC.
 
 ## Publicar en producción
 
-### Backend en Render
+Orden recomendado: primero la base de datos, después el backend, después el
+frontend y al final Stripe.
 
-1. Sube el repositorio a GitHub.
-2. En Render: **New → Blueprint**, elige el repositorio. Render lee
-   `render.yaml` y pide los secretos:
-   - `DATABASE_URL`: cadena de PostgreSQL (por ejemplo, Supabase).
-   - `ADMIN_PASSWORD`: contraseña del admin.
-   - `FRONTEND_URL`: URL pública del frontend (por ejemplo,
-     `https://tu-tienda.vercel.app`).
-   - `CORS_ORIGINS`: la misma URL del frontend.
-   - `STRIPE_SECRET_KEY` y `STRIPE_WEBHOOK_SECRET`.
-3. Cuando termine, apunta la URL del servicio (por ejemplo,
-   `https://ecoflow-tienda-backend.onrender.com`) y crea el webhook de Stripe
-   con `https://ecoflow-tienda-backend.onrender.com/api/pedidos/webhook`.
+### 1. Base de datos PostgreSQL (Neon)
 
-### Frontend en Vercel
+Neon tiene un plan gratuito sin fecha de caducidad. El PostgreSQL gratuito de
+Render se borra a los 30 días, así que no sirve para una tienda real.
 
-1. En Vercel importa el repositorio y pon `frontend` como directorio raíz.
-2. Define la variable `API_URL` con la URL del backend más `/api`:
-   `https://ecoflow-tienda-backend.onrender.com/api`.
-3. Publica. Vercel instala, construye y sirve la web.
+1. Crea una cuenta en https://console.neon.tech y un proyecto en una región de
+   Europa.
+2. Copia la cadena de conexión (connection string) con **Connection pooling**
+   activado. Empieza por `postgresql://` e incluye `?sslmode=require`.
+
+### 2. Backend en Render
+
+1. En Render: **New → Blueprint**, elige `gunnersito/ecoflow-tienda`. Render lee
+   `render.yaml` y pide dos valores:
+   - `DATABASE_URL`: la cadena de conexión de Neon.
+   - `ADMIN_PASSWORD`: la contraseña del admin.
+2. Espera a que termine el despliegue y abre
+   `https://TU-BACKEND.onrender.com/health`: debe responder
+   `{"status": "healthy"}`.
+3. Anota la URL del servicio. El plan gratuito duerme el servicio tras 15
+   minutos sin visitas; la primera petición tarda alrededor de un minuto.
+
+### 3. Frontend en Vercel
+
+1. En https://vercel.com/new importa el repositorio
+   `gunnersito/ecoflow-tienda`.
+2. Pon `frontend` como **Root Directory** y deja el framework en Next.js.
+3. En **Environment Variables** añade `API_URL` con la URL del backend más
+   `/api` (por ejemplo `https://ecoflow-tienda-backend.onrender.com/api`).
+4. Pulsa **Deploy** y anota la URL pública (por ejemplo
+   `https://ecoflow-tienda.vercel.app`). Si cambias `API_URL` después, hay que
+   volver a desplegar.
+
+### 4. Cerrar la configuración
+
+1. En Render, en el servicio del backend: **Environment** → añade
+   `FRONTEND_URL` y `CORS_ORIGINS` con la URL de Vercel. Guarda: Render vuelve
+   a desplegar solo.
+2. Cuando toque configurar los pagos, añade en Render `STRIPE_SECRET_KEY` y
+   `STRIPE_WEBHOOK_SECRET` (ver la sección de Stripe) y crea el webhook con
+   `https://TU-BACKEND.onrender.com/api/pedidos/webhook`.
 
 ## Variables de entorno del backend
 
