@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  /* Verde de marca, para acentos y precios de oferta */
+  --color-eco-50: #f0fdf4;
+  --color-eco-100: #dcfce7;
+  --color-eco-200: #bbf7d0;
+  --color-eco-500: #22c55e;
+  --color-eco-600: #16a34a;
+  --color-eco-700: #15803d;
+  --color-eco-900: #14532d;
+
+  /* Tinta: fondos oscuros del hero y del panel */
+  --color-tinta-800: #1b2320;
+  --color-tinta-900: #111815;
+  --color-tinta-950: #0a0f0d;
+
+  /* Lima: acento de energía en fondos oscuros */
+  --color-lima-300: #bef264;
+  --color-lima-400: #a3e635;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #f7f8f7;
+    color: #111815;
+  }
+}

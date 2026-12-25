@@ -1,0 +1,35 @@
+# Despliegue del backend en Render.
+# En el panel: New -> Blueprint, elige este repositorio y Render lee este fichero.
+# El frontend (carpeta frontend) se publica aparte en Vercel.
+services:
+  - type: web
+    name: ecoflow-tienda-backend
+    runtime: python
+    rootDir: backend
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.16
+      # Render genera un valor aleatorio: la clave de sesión no se escribe a mano.
+      - key: SECRET_KEY
+        generateValue: true
+      # Secretos que Render pide al crear el blueprint y guarda cifrados.
+      - key: DATABASE_URL
+        sync: false
+      - key: ADMIN_USERNAME
+        value: admin
+      - key: ADMIN_PASSWORD
+        sync: false
+      # URL pública del frontend (para los enlaces de vuelta de Stripe y CORS).
+      - key: FRONTEND_URL
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false
+      # Pagos: claves de Stripe (https://dashboard.stripe.com/apikeys).
+      - key: STRIPE_SECRET_KEY
+        sync: false
+      - key: STRIPE_WEBHOOK_SECRET
+        sync: false

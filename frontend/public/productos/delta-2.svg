@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Estación de energía portátil EcoFlow DELTA 2">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2f5f3"/><stop offset="1" stop-color="#e2e8e3"/></linearGradient>
+    <linearGradient id="cuerpo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b4541"/><stop offset="1" stop-color="#1a211e"/></linearGradient>
+    <linearGradient id="frente" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2320"/><stop offset="1" stop-color="#0d1210"/></linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <ellipse cx="200" cy="342" rx="122" ry="13" fill="#0a0f0d" opacity=".1"/>
+
+  <!-- asa -->
+  <path d="M152 110 V92 a48 20 0 0 1 96 0 v18" fill="none" stroke="#232b28" stroke-width="14" stroke-linecap="round"/>
+  <!-- cuerpo -->
+  <rect x="104" y="104" width="192" height="232" rx="28" fill="url(#cuerpo)"/>
+  <!-- frente -->
+  <rect x="104" y="222" width="192" height="114" rx="26" fill="url(#frente)"/>
+  <rect x="104" y="222" width="192" height="10" fill="#2c3532"/>
+
+  <!-- pantalla -->
+  <rect x="128" y="132" width="78" height="44" rx="9" fill="#0b0f0e" stroke="#37423e" stroke-width="2"/>
+  <rect x="137" y="148" width="13" height="18" rx="2" fill="#a3e635"/>
+  <rect x="154" y="140" width="13" height="26" rx="2" fill="#a3e635" opacity=".8"/>
+  <rect x="171" y="145" width="13" height="21" rx="2" fill="#a3e635" opacity=".6"/>
+  <text x="176" y="168" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#86efac" text-anchor="middle">88%</text>
+  <!-- botón de encendido -->
+  <circle cx="254" cy="154" r="12" fill="#2c3532"/>
+  <circle cx="254" cy="154" r="5" fill="#86efac"/>
+
+  <!-- tomas AC -->
+  <g>
+    <rect x="126" y="248" width="44" height="34" rx="8" fill="#2a322f" stroke="#4b5853" stroke-width="2"/>
+    <circle cx="141" cy="265" r="2.4" fill="#8b9893"/>
+    <circle cx="155" cy="265" r="2.4" fill="#8b9893"/>
+    <rect x="146" y="254" width="4" height="8" rx="1" fill="#8b9893"/>
+    <rect x="176" y="248" width="44" height="34" rx="8" fill="#2a322f" stroke="#4b5853" stroke-width="2"/>
+    <circle cx="191" cy="265" r="2.4" fill="#8b9893"/>
+    <circle cx="205" cy="265" r="2.4" fill="#8b9893"/>
+    <rect x="196" y="254" width="4" height="8" rx="1" fill="#8b9893"/>
+  </g>
+  <!-- USB -->
+  <g fill="#2a322f" stroke="#4b5853" stroke-width="2">
+    <rect x="232" y="250" width="40" height="12" rx="6"/>
+    <rect x="232" y="268" width="40" height="12" rx="6"/>
+  </g>
+  <circle cx="244" cy="256" r="2" fill="#8b9893"/>
+  <circle cx="244" cy="274" r="2" fill="#8b9893"/>
+
+  <!-- detalle inferior -->
+  <rect x="126" y="306" width="148" height="8" rx="4" fill="#26302c"/>
+</svg>

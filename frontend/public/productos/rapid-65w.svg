@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Cargador de sobremesa EcoFlow RAPID 65 W">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3f4f3"/><stop offset="1" stop-color="#e2e5e3"/></linearGradient>
+    <linearGradient id="caja" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f3a36"/><stop offset="1" stop-color="#131917"/></linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <ellipse cx="200" cy="330" rx="110" ry="12" fill="#0a0f0d" opacity=".1"/>
+
+  <!-- cable -->
+  <path d="M268 262 C 320 280, 318 330, 268 328 C 236 326, 232 300, 250 292" fill="none" stroke="#1b2220" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- cuerpo cuadrado redondeado -->
+  <rect x="104" y="112" width="192" height="176" rx="34" fill="url(#caja)"/>
+  <rect x="104" y="112" width="192" height="176" rx="34" fill="none" stroke="#ffffff" stroke-opacity=".1" stroke-width="2"/>
+  <!-- detalle superior -->
+  <rect x="116" y="124" width="168" height="76" rx="24" fill="#222c28"/>
+  <circle cx="276" cy="148" r="5" fill="#a3e635"/>
+  <text x="200" y="166" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#e7ece9" text-anchor="middle" letter-spacing="2">65 W</text>
+  <text x="200" y="186" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#8b9893" text-anchor="middle" letter-spacing="3">GAN · RAPID</text>
+
+  <!-- puertos -->
+  <g fill="#0b0f0e" stroke="#4b5853" stroke-width="2">
+    <rect x="126" y="218" width="38" height="13" rx="6.5"/>
+    <rect x="180" y="218" width="38" height="13" rx="6.5"/>
+    <rect x="234" y="218" width="38" height="13" rx="6.5"/>
+    <rect x="126" y="248" width="52" height="15" rx="4"/>
+  </g>
+  <g fill="#8b9893">
+    <circle cx="136" cy="224.5" r="2"/>
+    <circle cx="190" cy="224.5" r="2"/>
+    <circle cx="244" cy="224.5" r="2"/>
+  </g>
+  <rect x="136" y="252.5" width="32" height="6" rx="2" fill="#8b9893"/>
+  <circle cx="270" cy="255" r="4" fill="#a3e635"/>
+</svg>

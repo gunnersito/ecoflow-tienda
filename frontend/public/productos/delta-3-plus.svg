@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Estación de energía portátil EcoFlow DELTA 3 Plus">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6f5"/><stop offset="1" stop-color="#e3e8e6"/></linearGradient>
+    <linearGradient id="cuerpo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e7eae8"/><stop offset="1" stop-color="#b9c0bc"/></linearGradient>
+    <linearGradient id="frente" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#222a27"/><stop offset="1" stop-color="#101513"/></linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <ellipse cx="200" cy="342" rx="124" ry="13" fill="#0a0f0d" opacity=".1"/>
+
+  <!-- asa -->
+  <path d="M148 112 V94 a52 20 0 0 1 104 0 v18" fill="none" stroke="#cfd5d1" stroke-width="15" stroke-linecap="round"/>
+  <path d="M148 112 V94 a52 20 0 0 1 104 0 v18" fill="none" stroke="#9aa39e" stroke-width="4" stroke-linecap="round" opacity=".5"/>
+  <!-- cuerpo -->
+  <rect x="100" y="104" width="200" height="232" rx="30" fill="url(#cuerpo)"/>
+  <rect x="100" y="104" width="200" height="232" rx="30" fill="none" stroke="#ffffff" stroke-opacity=".5" stroke-width="2"/>
+  <!-- frente -->
+  <rect x="100" y="218" width="200" height="118" rx="28" fill="url(#frente)"/>
+  <rect x="100" y="218" width="200" height="10" fill="#2f3935"/>
+
+  <!-- pantalla -->
+  <rect x="124" y="130" width="96" height="52" rx="10" fill="#0b0f0e" stroke="#3a4540" stroke-width="2"/>
+  <rect x="134" y="148" width="12" height="22" rx="2" fill="#5eead4"/>
+  <rect x="150" y="140" width="12" height="30" rx="2" fill="#5eead4" opacity=".8"/>
+  <rect x="166" y="145" width="12" height="25" rx="2" fill="#5eead4" opacity=".6"/>
+  <rect x="182" y="152" width="12" height="18" rx="2" fill="#5eead4" opacity=".4"/>
+  <text x="184" y="176" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#99f6e4" text-anchor="middle">FAST</text>
+  <!-- luz de emergencia -->
+  <rect x="238" y="134" width="40" height="16" rx="8" fill="#fef9c3" stroke="#e5e7eb" stroke-width="2"/>
+  <circle cx="258" cy="166" r="11" fill="#2c3532"/>
+  <circle cx="258" cy="166" r="4.5" fill="#5eead4"/>
+
+  <!-- tomas -->
+  <g>
+    <rect x="122" y="246" width="44" height="36" rx="8" fill="#2a322f" stroke="#4b5853" stroke-width="2"/>
+    <circle cx="137" cy="264" r="2.4" fill="#8b9893"/>
+    <circle cx="151" cy="264" r="2.4" fill="#8b9893"/>
+    <rect x="142" y="252" width="4" height="8" rx="1" fill="#8b9893"/>
+    <rect x="174" y="246" width="44" height="36" rx="8" fill="#2a322f" stroke="#4b5853" stroke-width="2"/>
+    <circle cx="189" cy="264" r="2.4" fill="#8b9893"/>
+    <circle cx="203" cy="264" r="2.4" fill="#8b9893"/>
+    <rect x="194" y="252" width="4" height="8" rx="1" fill="#8b9893"/>
+  </g>
+  <g fill="#2a322f" stroke="#4b5853" stroke-width="2">
+    <rect x="232" y="248" width="42" height="12" rx="6"/>
+    <rect x="232" y="268" width="42" height="12" rx="6"/>
+  </g>
+  <circle cx="244" cy="254" r="2" fill="#8b9893"/>
+  <circle cx="244" cy="274" r="2" fill="#8b9893"/>
+
+  <rect x="122" y="306" width="156" height="8" rx="4" fill="#26302c"/>
+</svg>

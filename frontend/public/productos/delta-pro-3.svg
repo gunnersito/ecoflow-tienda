@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Estación de energía portátil EcoFlow DELTA Pro 3">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1f2f1"/><stop offset="1" stop-color="#dfe3e1"/></linearGradient>
+    <linearGradient id="cuerpo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#414b47"/><stop offset="1" stop-color="#1b2220"/></linearGradient>
+    <linearGradient id="frente" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2421"/><stop offset="1" stop-color="#0c100f"/></linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <ellipse cx="200" cy="346" rx="140" ry="13" fill="#0a0f0d" opacity=".12"/>
+
+  <!-- asa superior -->
+  <path d="M120 120 V100 a16 16 0 0 1 16 -16 h128 a16 16 0 0 1 16 16 v20" fill="none" stroke="#252d2a" stroke-width="14" stroke-linecap="round"/>
+  <!-- cuerpo grande -->
+  <rect x="76" y="118" width="248" height="212" rx="26" fill="url(#cuerpo)"/>
+  <!-- protectores laterales -->
+  <rect x="70" y="150" width="16" height="128" rx="8" fill="#2a3330"/>
+  <rect x="314" y="150" width="16" height="128" rx="8" fill="#2a3330"/>
+  <!-- frente -->
+  <rect x="76" y="228" width="248" height="102" rx="24" fill="url(#frente)"/>
+  <rect x="76" y="228" width="248" height="9" fill="#313b37"/>
+
+  <!-- pantalla grande -->
+  <rect x="100" y="140" width="118" height="62" rx="10" fill="#0b0f0e" stroke="#3a4540" stroke-width="2"/>
+  <rect x="112" y="162" width="14" height="26" rx="2" fill="#a3e635"/>
+  <rect x="132" y="152" width="14" height="36" rx="2" fill="#a3e635" opacity=".8"/>
+  <rect x="152" y="158" width="14" height="30" rx="2" fill="#a3e635" opacity=".6"/>
+  <rect x="172" y="166" width="14" height="22" rx="2" fill="#a3e635" opacity=".4"/>
+  <text x="200" y="190" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#bef264" text-anchor="end">3.9 kW</text>
+  <!-- rejilla / ventilación -->
+  <g stroke="#3a4540" stroke-width="3" stroke-linecap="round">
+    <line x1="240" y1="152" x2="298" y2="152"/>
+    <line x1="240" y1="162" x2="298" y2="162"/>
+    <line x1="240" y1="172" x2="298" y2="172"/>
+    <line x1="240" y1="182" x2="298" y2="182"/>
+    <line x1="240" y1="192" x2="298" y2="192"/>
+  </g>
+  <circle cx="310" cy="240" r="11" fill="#2c3532"/>
+  <circle cx="310" cy="240" r="4.5" fill="#a3e635"/>
+
+  <!-- tomas -->
+  <g>
+    <rect x="98" y="256" width="48" height="38" rx="8" fill="#2a322f" stroke="#4b5853" stroke-width="2"/>
+    <circle cx="114" cy="275" r="2.6" fill="#8b9893"/>
+    <circle cx="130" cy="275" r="2.6" fill="#8b9893"/>
+    <rect x="120" y="262" width="4" height="9" rx="1" fill="#8b9893"/>
+    <rect x="154" y="256" width="48" height="38" rx="8" fill="#2a322f" stroke="#4b5853" stroke-width="2"/>
+    <circle cx="170" cy="275" r="2.6" fill="#8b9893"/>
+    <circle cx="186" cy="275" r="2.6" fill="#8b9893"/>
+    <rect x="176" y="262" width="4" height="9" rx="1" fill="#8b9893"/>
+  </g>
+  <g fill="#2a322f" stroke="#4b5853" stroke-width="2">
+    <rect x="216" y="258" width="42" height="13" rx="6"/>
+    <rect x="216" y="279" width="42" height="13" rx="6"/>
+  </g>
+  <circle cx="228" cy="264" r="2" fill="#8b9893"/>
+  <circle cx="228" cy="286" r="2" fill="#8b9893"/>
+  <!-- ruedas -->
+  <circle cx="112" cy="330" r="11" fill="#1b2220" stroke="#4b5853" stroke-width="3"/>
+  <circle cx="288" cy="330" r="11" fill="#1b2220" stroke="#4b5853" stroke-width="3"/>
+</svg>

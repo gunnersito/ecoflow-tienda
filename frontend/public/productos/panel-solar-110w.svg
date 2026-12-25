@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Panel solar portátil de 110 W">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3f4ef"/><stop offset="1" stop-color="#e2e5da"/></linearGradient>
+    <linearGradient id="celda" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e3a5f"/><stop offset="1" stop-color="#0d2038"/></linearGradient>
+    <linearGradient id="brillo" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff" stop-opacity=".28"/><stop offset=".5" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <ellipse cx="200" cy="332" rx="140" ry="12" fill="#0a0f0d" opacity=".1"/>
+
+  <!-- panel trasero desplegado -->
+  <g transform="translate(200 176) rotate(-8) translate(-200 -176)">
+    <rect x="64" y="96" width="272" height="164" rx="16" fill="#1b2220"/>
+    <rect x="72" y="104" width="256" height="148" rx="10" fill="#0f1715"/>
+    <g fill="url(#celda)">
+      <rect x="80" y="112" width="112" height="62" rx="6"/>
+      <rect x="200" y="112" width="112" height="62" rx="6"/>
+      <rect x="80" y="182" width="112" height="62" rx="6"/>
+      <rect x="200" y="182" width="112" height="62" rx="6"/>
+    </g>
+    <!-- líneas de las celdas -->
+    <g stroke="#3b82f6" stroke-opacity=".35" stroke-width="1.5">
+      <line x1="136" y1="112" x2="136" y2="174"/>
+      <line x1="256" y1="112" x2="256" y2="174"/>
+      <line x1="136" y1="182" x2="136" y2="244"/>
+      <line x1="256" y1="182" x2="256" y2="244"/>
+      <line x1="80" y1="143" x2="192" y2="143"/>
+      <line x1="200" y1="143" x2="312" y2="143"/>
+      <line x1="80" y1="213" x2="192" y2="213"/>
+      <line x1="200" y1="213" x2="312" y2="213"/>
+    </g>
+    <rect x="72" y="104" width="256" height="148" rx="10" fill="url(#brillo)"/>
+  </g>
+
+  <!-- asa / bolsa -->
+  <rect x="164" y="296" width="72" height="16" rx="8" fill="#2a3330"/>
+  <circle cx="286" cy="314" r="5" fill="#22c55e"/>
+  <text x="200" y="350" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#5b6763" text-anchor="middle" letter-spacing="3">110 W · PLEGABLE</text>
+</svg>
