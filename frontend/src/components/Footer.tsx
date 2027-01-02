@@ -18,7 +18,7 @@ export default function Footer() {
         </div>
 
         <div className="text-xs leading-relaxed text-neutral-500 sm:text-right">
-          <p>Precios con IVA incluido. Gastos de envío calculados en el carrito.</p>
+          <p>Precios con impuestos incluidos. Gastos de envío calculados en el carrito.</p>
           <p className="mt-1">
             Pago seguro con Stripe ·{" "}
             <Link href="/admin" className="font-medium text-neutral-700 underline-offset-2 hover:underline">
