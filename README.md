@@ -81,8 +81,8 @@ fecha futura y cualquier CVC.
 
 ## Envío y precios
 
-- Los precios se guardan en **céntimos** de euro, con IVA incluido.
-- Envío: 4,90 € y gratis a partir de 499 € (`ENVIO_CENTS` y
+- Los precios se guardan en **céntimos** de dólar (USD), con impuestos incluidos.
+- Envío: 4,90 $ y gratis a partir de 499 $ (`ENVIO_CENTS` y
   `ENVIO_GRATIS_DESDE_CENTS` en `backend/.env`). El importe final del pedido
   lo calcula siempre el backend con los precios de la base de datos.
 - Los 7 productos que vienen al principio son de ejemplo: cambia sus precios,
