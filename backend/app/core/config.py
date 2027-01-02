@@ -27,6 +27,10 @@ logger = logging.getLogger(__name__)
 DATABASE_URL = (os.getenv("DATABASE_URL") or "").strip() or f"sqlite:///{BASE_DIR / 'tienda.db'}"
 if DATABASE_URL.startswith("postgres://"):
     DATABASE_URL = DATABASE_URL.replace("postgres://", "postgresql://", 1)
+# SQLAlchemy 2.1 usa psycopg (v3) por defecto para "postgresql://".
+# El proyecto instala psycopg2, así que se indica el driver explícitamente.
+if DATABASE_URL.startswith("postgresql://"):
+    DATABASE_URL = DATABASE_URL.replace("postgresql://", "postgresql+psycopg2://", 1)
 
 # ============================================================
 # SEGURIDAD Y SESIÓN DEL ADMIN
