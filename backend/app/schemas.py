@@ -23,7 +23,7 @@ class ProductoEntrada(BaseModel):
     nombre: str = Field(min_length=2, max_length=160)
     descripcion: str = Field(default="", max_length=4000)
     categoria: str = Field(default="General", max_length=80)
-    precio_cents: int = Field(ge=0, le=100_000_000, description="Precio en céntimos, IVA incluido.")
+    precio_cents: int = Field(ge=0, le=100_000_000, description="Precio en céntimos (USD), impuestos incluidos.")
     precio_anterior_cents: int | None = Field(default=None, ge=0, le=100_000_000)
     stock: int = Field(default=0, ge=0, le=1_000_000)
     imagen: str = Field(default="", max_length=500)
