@@ -155,7 +155,7 @@ export default function ProductoPage() {
                 {formatearPrecio(producto.precio_anterior_cents)}
               </span>
             )}
-            <span className="text-xs text-neutral-500">IVA incluido</span>
+            <span className="text-xs text-neutral-500">Impuestos incluidos</span>
           </div>
 
           <div className="mt-2">
@@ -218,7 +218,7 @@ export default function ProductoPage() {
           <ul className="mt-8 grid gap-2 border-t border-black/5 pt-6 text-sm text-neutral-600">
             <li className="flex items-center gap-2">
               <Truck className="size-4 text-eco-600" aria-hidden />
-              Envío a toda España. Gastos calculados en el carrito.
+              Envío a toda Cuba. Gastos calculados en el carrito.
             </li>
             <li className="flex items-center gap-2">
               <ShieldCheck className="size-4 text-eco-600" aria-hidden />
