@@ -75,7 +75,7 @@ export default function InicioPage() {
           <ul className="mt-10 grid max-w-2xl gap-3 text-sm text-white/75 sm:grid-cols-3">
             <li className="flex items-center gap-2">
               <Truck className="size-4 shrink-0 text-lima-400" aria-hidden />
-              Envío a toda España
+              Envío a toda Cuba
             </li>
             <li className="flex items-center gap-2">
               <ShieldCheck className="size-4 shrink-0 text-lima-400" aria-hidden />
@@ -95,7 +95,7 @@ export default function InicioPage() {
           <div>
             <h2 className="text-2xl font-bold tracking-tight text-tinta-950">Catálogo</h2>
             <p className="mt-1 text-sm text-neutral-500">
-              Precios con IVA incluido. Elige un producto para ver los detalles.
+              Precios con impuestos incluidos. Elige un producto para ver los detalles.
             </p>
           </div>
         </div>
