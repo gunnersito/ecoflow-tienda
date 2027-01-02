@@ -4,7 +4,7 @@ export type Producto = {
   nombre: string;
   descripcion: string;
   categoria: string;
-  /** Precio en céntimos de euro, IVA incluido. */
+  /** Precio en céntimos de dólar (USD), impuestos incluidos. */
   precio_cents: number;
   /** Precio anterior (tachado) en céntimos, o null si no está de oferta. */
   precio_anterior_cents: number | null;
