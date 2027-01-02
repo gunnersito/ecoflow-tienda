@@ -1,6 +1,6 @@
-const formateadorEuro = new Intl.NumberFormat("es-ES", {
+const formateadorDolar = new Intl.NumberFormat("en-US", {
   style: "currency",
-  currency: "EUR",
+  currency: "USD",
 });
 
 const formateadorFecha = new Intl.DateTimeFormat("es-ES", {
@@ -8,9 +8,9 @@ const formateadorFecha = new Intl.DateTimeFormat("es-ES", {
   timeStyle: "short",
 });
 
-/** 89900 -> "899,00 €" */
+/** 89900 -> "$899.00" */
 export function formatearPrecio(cents: number): string {
-  return formateadorEuro.format(cents / 100);
+  return formateadorDolar.format(cents / 100);
 }
 
 /** Fecha ISO -> "25 dic 2026, 10:30" */
@@ -30,22 +30,25 @@ export function crearSlug(texto: string): string {
 }
 
 /**
- * Convierte un precio escrito en euros ("1.049,00" o "1049" o "1049.5") a
+ * Convierte un precio escrito en dólares ("1,049.00" o "899.50" o "899") a
  * céntimos. Devuelve null si el texto no es un número válido.
  */
-export function eurosACentimos(texto: string): number | null {
-  let limpio = texto.trim().replace(/\s|€/g, "");
+export function dolaresACentimos(texto: string): number | null {
+  let limpio = texto.trim().replace(/[\s$]/g, "");
   if (!limpio) return null;
-  // Formato español: punto para los miles y coma para los decimales.
-  if (limpio.includes(",")) {
-    limpio = limpio.replace(/\./g, "").replace(",", ".");
+  if (limpio.includes(",") && limpio.includes(".")) {
+    // Formato con coma para los miles y punto para los decimales: 1,049.00.
+    limpio = limpio.replace(/,/g, "");
+  } else if (limpio.includes(",")) {
+    // Coma decimal (formato español): 899,50.
+    limpio = limpio.replace(",", ".");
   }
   if (!/^\d+(\.\d{1,2})?$/.test(limpio)) return null;
   return Math.round(Number(limpio) * 100);
 }
 
-/** 89900 -> "899" (o "899,50" si tiene céntimos), para los campos del admin. */
-export function centimosAEuros(cents: number | null): string {
+/** 89900 -> "899" (o "899.50" si tiene céntimos), para los campos del admin. */
+export function centimosADolares(cents: number | null): string {
   if (cents === null) return "";
-  return cents % 100 === 0 ? String(cents / 100) : (cents / 100).toFixed(2).replace(".", ",");
+  return cents % 100 === 0 ? String(cents / 100) : (cents / 100).toFixed(2);
 }
