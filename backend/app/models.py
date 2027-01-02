@@ -21,7 +21,7 @@ class Producto(Base):
     nombre: Mapped[str] = mapped_column(String(160))
     descripcion: Mapped[str] = mapped_column(Text, default="")
     categoria: Mapped[str] = mapped_column(String(80), default="General")
-    # Precios en céntimos de euro, con IVA incluido.
+    # Precios en céntimos de dólar (USD), con impuestos incluidos.
     precio_cents: Mapped[int] = mapped_column(Integer)
     # Precio anterior (tachado). Vacío si el producto no está de oferta.
     precio_anterior_cents: Mapped[int | None] = mapped_column(Integer, nullable=True, default=None)
@@ -46,7 +46,7 @@ class Pedido(Base):
     subtotal_cents: Mapped[int] = mapped_column(Integer)
     envio_cents: Mapped[int] = mapped_column(Integer, default=0)
     total_cents: Mapped[int] = mapped_column(Integer)
-    moneda: Mapped[str] = mapped_column(String(3), default="eur")
+    moneda: Mapped[str] = mapped_column(String(3), default="usd")
     creado_en: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=_ahora)
     pagado_en: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
 
