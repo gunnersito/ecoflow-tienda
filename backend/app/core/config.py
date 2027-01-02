@@ -75,10 +75,10 @@ CORS_ORIGINS = _cors_desde_entorno or CORS_ORIGINS_DEFAULT
 # ============================================================
 # URL pública del frontend: se usa para los enlaces de vuelta de Stripe.
 FRONTEND_URL = (os.getenv("FRONTEND_URL") or "http://localhost:3000").rstrip("/")
-MONEDA = "eur"
+MONEDA = "usd"
 PAISES_ENVIO = ["ES"]
 
-# Envío en céntimos: 4,90 € de gastos y gratis a partir de 499 €.
+# Envío en céntimos: 4,90 $ de gastos y gratis a partir de 499 $.
 ENVIO_CENTS = int(os.getenv("ENVIO_CENTS") or 490)
 ENVIO_GRATIS_DESDE_CENTS = int(os.getenv("ENVIO_GRATIS_DESDE_CENTS") or 49900)
 
