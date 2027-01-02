@@ -16,7 +16,7 @@ type ConfigTienda = {
 
 // Valores por defecto mientras llega la configuración real del backend.
 const CONFIG_INICIAL: ConfigTienda = {
-  moneda: "eur",
+  moneda: "usd",
   envio_cents: 490,
   envio_gratis_desde_cents: 49900,
 };
