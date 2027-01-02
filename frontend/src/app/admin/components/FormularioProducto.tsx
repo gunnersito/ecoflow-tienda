@@ -4,7 +4,7 @@ import { useState } from "react";
 import { X } from "lucide-react";
 
 import { mensajeError } from "@/lib/api";
-import { centimosAEuros, crearSlug, eurosACentimos } from "@/lib/formato";
+import { centimosADolares, crearSlug, dolaresACentimos } from "@/lib/formato";
 import type { Producto, ProductoEntrada } from "@/lib/tipos";
 
 type Props = {
@@ -23,9 +23,9 @@ export default function FormularioProducto({ producto, onGuardar, onCerrar }: Pr
   const [slug, setSlug] = useState(producto?.slug ?? "");
   const [slugTocado, setSlugTocado] = useState(producto !== null);
   const [categoria, setCategoria] = useState(producto?.categoria ?? "Estaciones de energía");
-  const [precio, setPrecio] = useState(centimosAEuros(producto?.precio_cents ?? null));
+  const [precio, setPrecio] = useState(centimosADolares(producto?.precio_cents ?? null));
   const [precioAnterior, setPrecioAnterior] = useState(
-    centimosAEuros(producto?.precio_anterior_cents ?? null),
+    centimosADolares(producto?.precio_anterior_cents ?? null),
   );
   const [stock, setStock] = useState(String(producto?.stock ?? 0));
   const [imagen, setImagen] = useState(producto?.imagen ?? "");
@@ -55,15 +55,15 @@ export default function FormularioProducto({ producto, onGuardar, onCerrar }: Pr
       return;
     }
 
-    const precioCents = eurosACentimos(precio);
+    const precioCents = dolaresACentimos(precio);
     if (precioCents === null) {
-      setError("El precio no es válido. Escribe, por ejemplo, 899 o 899,50.");
+      setError("El precio no es válido. Escribe, por ejemplo, 899 o 899.50.");
       return;
     }
 
     let anteriorCents: number | null = null;
     if (precioAnterior.trim() !== "") {
-      anteriorCents = eurosACentimos(precioAnterior);
+      anteriorCents = dolaresACentimos(precioAnterior);
       if (anteriorCents === null) {
         setError("El precio anterior no es válido. Déjalo vacío si no hay oferta.");
         return;
@@ -119,7 +119,7 @@ export default function FormularioProducto({ producto, onGuardar, onCerrar }: Pr
               {producto ? "Editar producto" : "Nuevo producto"}
             </h2>
             <p className="mt-1 text-sm text-neutral-500">
-              Los precios se escriben en euros, con IVA incluido.
+              Los precios se escriben en dólares (USD), con impuestos incluidos.
             </p>
           </div>
           <button
@@ -201,7 +201,7 @@ export default function FormularioProducto({ producto, onGuardar, onCerrar }: Pr
           <div className="grid gap-4 sm:grid-cols-2">
             <div>
               <label htmlFor="producto-precio" className={CLASE_ETIQUETA}>
-                Precio (€)
+                Precio ($)
               </label>
               <input
                 id="producto-precio"
@@ -215,7 +215,7 @@ export default function FormularioProducto({ producto, onGuardar, onCerrar }: Pr
             </div>
             <div>
               <label htmlFor="producto-precio-anterior" className={CLASE_ETIQUETA}>
-                Precio anterior (€) <span className="font-normal text-neutral-400">— opcional</span>
+                Precio anterior ($) <span className="font-normal text-neutral-400">— opcional</span>
               </label>
               <input
                 id="producto-precio-anterior"
